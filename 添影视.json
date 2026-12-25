@@ -1,0 +1,116 @@
+{
+  "spider": "",
+  "logo": "https://q1.qlogo.cn/g?b=qq&nk=8752950&s=640",
+  "wallpaper": "https://wp.upx8.com/api.php",
+  "sites": [
+    {
+      "key": "ergHome",
+      "name": "添影视-首页",
+      "group": "学习",
+      "type": 3,
+      "api": "./py/儿歌/主线/添影视-首页.py",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0
+    },
+    {
+      "key": "ergBsp1",
+      "name": "添添┃宝宝巴士",
+      "group": "学习",
+      "type": 3,
+      "api": "./py/儿歌/主线/儿歌-宝宝巴士.py",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 0
+    },
+    {
+      "key": "ergDuoduo1",
+      "name": "添添┃儿歌多多",
+      "group": "学习",
+      "type": 3,
+      "api": "./py/儿歌/主线/儿歌-多多.py",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 0
+    },
+    {
+      "key": "ergTuxiaobei1",
+      "name": "添添┃兔小贝",
+      "group": "学习",
+      "type": 3,
+      "api": "./py/儿歌/主线/儿歌-兔小贝.py",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 0
+    },
+    {
+      "key": "ergBeilehu1",
+      "name": "添添┃贝乐虎",
+"group": "学习",
+      "type": 3,
+      "api": "./py/儿歌/主线/儿歌-贝乐虎.py",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 0
+    },
+    {
+      "key": "ergTuxiaobei2",
+      "name": "备用┃兔小贝",
+      "group": "学习",
+      "type": 3,
+      "api": "./py/儿歌/备用/儿歌-兔小贝.py",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 0
+    },
+    {
+      "key": "ergBeilehu2",
+      "name": "备用┃贝乐虎",
+      "group": "学习",
+      "type": 3,
+      "api": "./py/儿歌/备用/儿歌-贝乐虎.py",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 0
+    },
+    {
+      "key": "ergBeva2",
+      "name": "备用┃贝瓦儿歌",
+      "group": "学习",
+      "type": 3,
+      "api": "./py/儿歌/备用/儿歌-贝瓦.py",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 0,
+      "ext": {
+        "cookie": "SESSDATA=9720750e%2C1812700983%2C8b0c1%2Ac1CjDhEiX-bZk10U8CwQaBrxx4_42lzfF1V8ihlFh7WiNRiatDKIeDhtNJ6PddKJasS3ASVkhEZ0ZSaC02UnRaSVBreGFOSm16RnpoT3dHOFhIR1NLOTZJeEFtZTIydFlNSWltM1pVckFwYS1pa0NLMm92dDZUREZnNEJBbk9FQ1dnR1NNLWxsX2pBIIEC;bili_jct=ec718a80c0b84f871b16086f01641a17;DedeUserID=3537120673139368"
+}
+    },
+    {
+      "key": "ergDuoduo2",
+      "name": "备用┃儿歌多多",
+      "group": "学习",
+      "type": 3,
+      "api": "./py/儿歌/备用/儿歌-多多.py",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 0,
+      "ext": {
+        "cookie": "SESSDATA=9720750e%2C1812700983%2C8b0c1%2Ac1CjDhEiX-bZk10U8CwQaBrxx4_42lzfF1V8ihlFh7WiNRiatDKIeDhtNJ6PddKJasS3ASVkhEZ0ZSaC02UnRaSVBreGFOSm16RnpoT3dHOFhIR1NLOTZJeEFtZTIydFlNSWltM1pVckFwYS1pa0NLMm92dDZUREZnNEJBbk9FQ1dnR1NNLWxsX2pBIIEC;bili_jct=ec718a80c0b84f871b16086f01641a17;DedeUserID=3537120673139368"
+      }
+    },
+    {
+      "key": "ergBsp2",
+      "name": "备用┃宝宝巴士",
+      "group": "学习",
+      "type": 3,
+      "api": "./py/儿歌/备用/儿歌-宝宝巴士.py",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 0,
+      "ext": {
+        "cookie": "SESSDATA=9720750e%2C1812700983%2C8b0c1%2Ac1CjDhEiX-bZk10U8CwQaBrxx4_42lzfF1V8ihlFh7WiNRiatDKIeDhtNJ6PddKJasS3ASVkhEZ0ZSaC02UnRaSVBreGFOSm16RnpoT3dHOFhIR1NLOTZJeEFtZTIydFlNSWltM1pVckFwYS1pa0NLMm92dDZUREZnNEJBbk9FQ1dnR1NNLWxsX2pBIIEC;bili_jct=ec718a80c0b84f871b16086f01641a17;DedeUserID=3537120673139368"
+      }
+    }
+  ]
+}
